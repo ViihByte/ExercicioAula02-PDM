@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BioStars</string>
+    <string name="lana_del_rey">Lana Del Rey</string>
+    <string name="biografia">Lana Del Rey es una cantante, compositora y productora musical estadounidense conocida por su estilo melancólico, cinematográfico y sofisticado. Su nombre real es Elizabeth Woolridge Grant, y nació el 21 de junio de 1985 en Nueva York, Estados Unidos.  Obtuvo reconocimiento internacional en 2011 con la canción Video Games, que llamó la atención por su estilo diferente y su atmósfera nostálgica. En 2012, lanzó el álbum Born to Die, que se convirtió en un gran éxito mundial y consolidó su carrera en la industria musical.  Su estilo musical mezcla pop, indie, rock alternativo y elementos retro, abordando temas como el amor, la fama, la soledad, la libertad y la intensidad emocional. Su estética visual está marcada por referencias vintage, glamour clásico y una atmósfera dramática, lo que la convirtió en un ícono de la cultura pop contemporánea.  A lo largo de su carrera, Lana Del Rey ha lanzado varios álbumes exitosos y ha recibido nominaciones a premios importantes. Es reconocida por su fuerte identidad artística y por influir en una nueva generación de artistas con su sonido único y profundo.</string>
+    <string name="stefan_salvatore">Stefan Salvatore</string>
+    <string name="biografia_stefan">Stefan Salvatore es uno de los protagonistas de la serie The Vampire Diaries. Convertido en vampiro en el siglo XIX, lucha constantemente por controlar sus instintos y mantener su humanidad. A diferencia de su hermano, Stefan intenta vivir de manera ética, buscando redención por los errores del pasado.</string>
+    <string name="katherine_pierce">Katherine Pierce</string>
+    <string name="biografia_katherina">Su historia está profundamente marcada por Katherine Pierce, la vampira manipuladora que lo convirtió y que también se involucró con su hermano. Katherine es conocida por su personalidad intensa, estratégica e impredecible.</string>
+    <string name="damon_salvatore">Damon Salvatore</string>
+    <string name="biografia_damon">La relación entre Stefan y su hermano Damon Salvatore está llena de conflictos, rivalidad y momentos de lealtad. Damon tiene un lado más impulsivo y oscuro, lo que contrasta con la naturaleza más sensible de Stefan. A pesar de sus diferencias, el vínculo entre los dos es uno de los pilares centrales de la historia.</string>
+</resources>
